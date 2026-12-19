@@ -1,6 +1,6 @@
 # Nova Nails & Beauty
 
-A responsive website concept for Nova Nails & Beauty, a nail and beauty salon based in Sutherland, NSW.
+A responsive website concept for Nova Nails & Beauty, a nail and beauty salon.
 
 ## Project Overview
 
@@ -14,7 +14,7 @@ This project showcases a modern digital presence for a local beauty business, wi
 
 ## Project Files
 
-- `nova-nails-beauty.html` – Main website
+- `index.html` – Main website
 - `logo.png` – Brand logo
 
 ## Status
