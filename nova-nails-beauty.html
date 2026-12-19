@@ -1,55 +1,409 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#f5f1e9">
-<title>Nova Nails & Beauty | A Moment of Calm</title>
-<meta name="description" content="Discover beautiful nails and restorative beauty treatments at Nova Nails & Beauty.">
-<script src="https://cdn.tailwindcss.com"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-<style>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="theme-color" content="#f5f1e9">
+        <title>Nova Nails & Beauty | Where Simplicity Meets Style</title>
+        <meta name="description" content="Discover beautiful nails and restorative beauty treatments at Nova Nails & Beauty.">
+        <script src="https://cdn.tailwindcss.com">
+        </script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js">
+        </script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js">
+        </script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js">
+        </script>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+        <style>
 :root{--bg:#f5f1e9;--surface:#ebe5da;--text:#292923;--muted:#817b70;--accent:#9ba58b;--accent2:#c9b69e;--font:'DM Sans',sans-serif;--heading:'Playfair Display',serif;--base:16px;--radius:16px;--spacing:1;--overlay:.22}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);font-size:var(--base);overflow-x:hidden;line-height:1.65}button,input,select{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}img{display:block;width:100%;object-fit:cover}::selection{background:var(--accent);color:white}.serif{font-family:var(--heading)}.eyebrow{text-transform:uppercase;letter-spacing:.24em;font-size:10px;font-weight:600;color:var(--muted)}.section{padding:calc(110px * var(--spacing)) 7%}.section-title{font-family:var(--heading);font-weight:400;font-size:clamp(36px,5vw,65px);line-height:1.12}.btn{display:inline-flex;justify-content:center;align-items:center;gap:12px;padding:15px 27px;border:1px solid var(--text);background:var(--text);color:var(--bg);font-size:11px;letter-spacing:.15em;text-transform:uppercase;transition:.3s;border-radius:2px}.btn:hover{background:var(--accent);border-color:var(--accent);transform:translateY(-2px)}.btn-outline{background:transparent;color:var(--text)}.nav{height:82px;position:fixed;top:0;left:0;right:0;z-index:100;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:color-mix(in srgb,var(--bg) 91%,transparent);backdrop-filter:blur(15px);border-bottom:1px solid #0000000d}.logo{font-family:var(--heading);font-size:25px;letter-spacing:.1em;line-height:1}.logo small{display:block;font:8px var(--font);letter-spacing:.35em;text-align:center;margin-top:6px}.nav-links{display:flex;align-items:center;gap:35px}.nav-links a{font-size:11px;letter-spacing:.13em;text-transform:uppercase}.nav-links a:hover{color:var(--accent)}.menu-toggle{display:none;background:none;border:0;font-size:25px}.hero{min-height:100vh;position:relative;display:flex;align-items:center;overflow:hidden;padding:130px 9% 80px}.hero-image{position:absolute;inset:0 0 0 40%;background:linear-gradient(90deg,var(--bg),transparent 45%),linear-gradient(rgba(30,30,20,var(--overlay)),rgba(30,30,20,var(--overlay))),url('https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1800&q=85') center/cover}.hero-content{position:relative;z-index:2;max-width:650px}.hero h1{font:400 clamp(55px,8vw,105px)/1.04 var(--heading);letter-spacing:-.045em;margin:22px 0}.hero h1 em{color:var(--accent);font-weight:400}.hero p{max-width:430px;color:var(--muted);font-size:15px;margin-bottom:32px}.hero-canvas{position:absolute;inset:0;pointer-events:none;z-index:1}.hero-bottom{position:absolute;bottom:35px;left:9%;right:9%;display:flex;justify-content:space-between;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}.intro{display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:center}.intro-image{height:570px;position:relative}.intro-image img{height:100%}.image-caption{position:absolute;bottom:22px;left:22px;background:var(--bg);padding:13px 19px;font-size:11px;letter-spacing:.1em}.intro-copy p{color:var(--muted);max-width:440px;margin:24px 0 30px}.services{background:var(--surface)}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:50px;gap:25px}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.service-card{background:var(--bg);overflow:hidden;border-radius:var(--radius);transition:.4s}.service-card:hover{transform:translateY(-8px);box-shadow:0 12px 40px #312b210f}.service-image{height:300px;overflow:hidden}.service-image img{height:100%;transition:transform .8s}.service-card:hover img{transform:scale(1.06)}.service-info{padding:25px}.service-info h3{font:25px var(--heading);margin:0 0 8px}.service-info p{font-size:13px;color:var(--muted);min-height:43px}.service-meta{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #ddd5c9;margin-top:20px;padding-top:16px;font-size:12px}.price{font-weight:600}.philosophy{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}.philosophy-image{height:600px}.philosophy-image img{height:100%}.quote{font:italic clamp(29px,4vw,48px)/1.35 var(--heading);margin:25px 0}.booking{background:var(--surface)}.booking-wrap{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:start}.booking-intro p{color:var(--muted);max-width:390px;margin-top:20px}.booking-form{background:var(--bg);padding:38px;box-shadow:0 12px 40px #312b210f;border-radius:var(--radius)}.form-label{display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}.field{width:100%;padding:13px;background:transparent;border:1px solid #dcd5c9;outline:none;border-radius:2px;color:var(--text)}.field:focus{border-color:var(--accent)}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:20px}.form-row{margin-bottom:20px}.booking-total{padding:20px 0;border-top:1px solid #ddd5c9;display:flex;justify-content:space-between;align-items:center}.booking-total strong{font:26px var(--heading)}#bookingMessage{margin-top:15px;font-size:13px}.testimonials{text-align:center}.testimonial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:55px}.review{padding:35px 27px;background:var(--surface);border-radius:var(--radius)}.stars{letter-spacing:5px;color:#a38b63;margin-bottom:15px}.review p{font:italic 20px/1.5 var(--heading)}.review small{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}.cta{background:var(--text);color:var(--bg);text-align:center;padding:100px 7%;position:relative;overflow:hidden}.cta h2{font:400 clamp(42px,6vw,72px)/1.1 var(--heading);margin:18px 0}.cta p{color:#c8c2b6;margin-bottom:30px}.cta .btn{background:var(--bg);color:var(--text);border-color:var(--bg)}footer{padding:65px 7% 25px;background:var(--surface)}.footer-main{display:flex;justify-content:space-between;gap:35px;flex-wrap:wrap;padding-bottom:50px}.footer-links{display:flex;gap:25px;flex-wrap:wrap;font-size:11px}.footer-bottom{border-top:1px solid #d7d0c5;padding-top:22px;display:flex;justify-content:space-between;font-size:10px;color:var(--muted)}
-#intro-screen{position:fixed;inset:0;z-index:9999;background:#e9e5da;display:flex;align-items:center;justify-content:center;flex-direction:column;color:#34362e}#intro-screen canvas{position:absolute;inset:0;width:100%;height:100%}.intro-brand{position:relative;text-align:center;z-index:2;opacity:0}.intro-brand h2{font:400 clamp(45px,9vw,95px) var(--heading);letter-spacing:.15em;margin:0}.intro-brand p{font-size:10px;letter-spacing:.4em;text-transform:uppercase;margin-top:8px}.intro-line{width:0;height:1px;background:var(--accent);margin:25px auto}#mobile-overlay{position:fixed;inset:0;background:var(--bg);z-index:200;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:28px;transform:translateY(-110%);transition:transform .55s cubic-bezier(.7,0,.2,1)}#mobile-overlay.open{transform:translateY(0)}#mobile-overlay a{font:32px var(--heading)}.mobile-close{position:absolute;top:25px;right:8%;font-size:30px;background:none;border:0}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);font-size:var(--base);overflow-x:hidden;line-height:1.65}button,input,select{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}img{display:block;width:100%;object-fit:cover}::selection{background:var(--accent);color:white}.serif{font-family:var(--heading)}.eyebrow{text-transform:uppercase;letter-spacing:.24em;font-size:10px;font-weight:600;color:var(--muted)}.section{padding:calc(110px * var(--spacing)) 7%}.section-title{font-family:var(--heading);font-weight:400;font-size:clamp(36px,5vw,65px);line-height:1.12}.btn{display:inline-flex;justify-content:center;align-items:center;gap:12px;padding:15px 27px;border:1px solid var(--text);background:var(--text);color:var(--bg);font-size:11px;letter-spacing:.15em;text-transform:uppercase;transition:.3s;border-radius:2px}.btn:hover{background:var(--accent);border-color:var(--accent);transform:translateY(-2px)}.btn-outline{background:transparent;color:var(--text)}.nav{height:82px;position:fixed;top:0;left:0;right:0;z-index:100;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:color-mix(in srgb,var(--bg) 91%,transparent);backdrop-filter:blur(15px);border-bottom:1px solid #0000000d}.logo{font-family:var(--heading);font-size:25px;letter-spacing:.1em;line-height:1}.logo small{display:block;font:8px var(--font);letter-spacing:.35em;text-align:center;margin-top:6px}.nav-logo{display:flex;align-items:center;flex:0 0 auto}.nav-logo img{display:block;width:auto;height:auto;max-width:150px;max-height:48px;object-fit:contain}.nav-links{display:flex;align-items:center;gap:35px}.nav-links a{font-size:11px;letter-spacing:.13em;text-transform:uppercase}.nav-links a:hover{color:var(--accent)}.menu-toggle{display:none;background:none;border:0;font-size:25px}.hero{min-height:100vh;position:relative;display:flex;align-items:center;overflow:hidden;padding:130px 9% 80px}.hero-image{position:absolute;inset:0 0 0 40%;background:linear-gradient(90deg,var(--bg),transparent 45%),linear-gradient(rgba(30,30,20,var(--overlay)),rgba(30,30,20,var(--overlay))),url('https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1800&q=85') center/cover}.hero-content{position:relative;z-index:2;max-width:650px}.hero h1{font:400 clamp(55px,8vw,105px)/1.04 var(--heading);letter-spacing:-.045em;margin:22px 0}.hero h1 em{color:var(--accent);font-weight:400}.hero p{max-width:430px;color:var(--muted);font-size:15px;margin-bottom:32px}.hero-canvas{position:absolute;inset:0;pointer-events:none;z-index:1}.hero-bottom{position:absolute;bottom:35px;left:9%;right:9%;display:flex;justify-content:space-between;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}.intro{display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:center}.intro-image{height:570px;position:relative}.intro-image img{height:100%}.image-caption{position:absolute;bottom:22px;left:22px;background:var(--bg);padding:13px 19px;font-size:11px;letter-spacing:.1em}.intro-copy p{color:var(--muted);max-width:440px;margin:24px 0 30px}.services{background:var(--surface)}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:50px;gap:25px}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.service-card{background:var(--bg);overflow:hidden;border-radius:var(--radius);transition:.4s}.service-card:hover{transform:translateY(-8px);box-shadow:0 12px 40px #312b210f}.service-image{height:300px;overflow:hidden}.service-image img{height:100%;transition:transform .8s}.service-card:hover img{transform:scale(1.06)}.service-info{padding:25px}.service-info h3{font:25px var(--heading);margin:0 0 8px}.service-info p{font-size:13px;color:var(--muted);min-height:43px}.service-meta{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #ddd5c9;margin-top:20px;padding-top:16px;font-size:12px}.price{font-weight:600}.philosophy{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}.philosophy-image{height:600px}.philosophy-image img{height:100%}.quote{font:italic clamp(29px,4vw,48px)/1.35 var(--heading);margin:25px 0}.booking{background:var(--surface)}.booking-wrap{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:start}.booking-intro p{color:var(--muted);max-width:390px;margin-top:20px}.booking-form{background:var(--bg);padding:38px;box-shadow:0 12px 40px #312b210f;border-radius:var(--radius)}.form-label{display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}.field{width:100%;padding:13px;background:transparent;border:1px solid #dcd5c9;outline:none;border-radius:2px;color:var(--text)}.field:focus{border-color:var(--accent)}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:20px}.form-row{margin-bottom:20px}.booking-total{padding:20px 0;border-top:1px solid #ddd5c9;display:flex;justify-content:space-between;align-items:center}.booking-total strong{font:26px var(--heading)}#bookingMessage{margin-top:15px;font-size:13px}.testimonials{text-align:center}.testimonial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:55px}.review{padding:35px 27px;background:var(--surface);border-radius:var(--radius)}.stars{letter-spacing:5px;color:#a38b63;margin-bottom:15px}.review p{font:italic 20px/1.5 var(--heading)}.review small{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}.cta{background:var(--text);color:var(--bg);text-align:center;padding:100px 7%;position:relative;overflow:hidden}.cta h2{font:400 clamp(42px,6vw,72px)/1.1 var(--heading);margin:18px 0}.cta p{color:#c8c2b6;margin-bottom:30px}.cta .btn{background:var(--bg);color:var(--text);border-color:var(--bg)}footer{padding:65px 7% 25px;background:var(--surface)}.footer-main{display:flex;justify-content:space-between;gap:35px;flex-wrap:wrap;padding-bottom:50px}.footer-links{display:flex;gap:25px;flex-wrap:wrap;font-size:11px}.footer-bottom{border-top:1px solid #d7d0c5;padding-top:22px;display:flex;justify-content:space-between;font-size:10px;color:var(--muted)}
+#intro-screen{position:fixed;inset:0;z-index:9999;background:#fef8f0;display:flex;align-items:center;justify-content:center;flex-direction:column;color:#34362e;overflow:hidden}#intro-screen canvas{position:absolute;inset:0;width:100%;height:100%}.intro-brand{position:relative;text-align:center;z-index:2;opacity:0;display:flex;align-items:center;justify-content:center;max-width:100%;max-height:100%}#introBrand img{display:block;width:auto;height:auto;max-width:82vw;max-height:75vh;object-fit:contain}.intro-brand h2{font:400 clamp(45px,9vw,95px) var(--heading);letter-spacing:.15em;margin:0}.intro-brand p{font-size:10px;letter-spacing:.4em;text-transform:uppercase;margin-top:8px}.intro-line{width:0;height:0px;background:var(--accent);margin:25px auto}#mobile-overlay{position:fixed;inset:0;background:var(--bg);z-index:200;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:28px;transform:translateY(-110%);transition:transform .55s cubic-bezier(.7,0,.2,1)}#mobile-overlay.open{transform:translateY(0)}#mobile-overlay a{font:32px var(--heading)}.mobile-close{position:absolute;top:25px;right:8%;font-size:30px;background:none;border:0}
 #studio-toggle{position:fixed;right:18px;bottom:20px;z-index:500;width:48px;height:48px;border-radius:50%;border:1px solid var(--text);background:var(--bg);color:var(--text);box-shadow:0 12px 40px #312b210f;display:flex;align-items:center;justify-content:center;font-size:19px}#studio{position:fixed;right:18px;bottom:80px;z-index:499;width:min(355px,calc(100vw - 36px));max-height:78vh;overflow:auto;background:var(--bg);border:1px solid #d7d0c5;box-shadow:0 20px 70px #0002;padding:23px;transform:translateX(120%);transition:.4s}#studio.open{transform:translateX(0)}.studio-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.studio-header h3{font:25px var(--heading)}.studio-close{background:none;border:0;font-size:21px}.control{margin-bottom:19px}.control-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:7px}.control label{font-size:10px;letter-spacing:.12em;text-transform:uppercase}.control output{font-size:11px;color:var(--muted)}.control input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}.control select{width:100%;padding:10px;border:1px solid #d7d0c5;background:var(--bg);color:var(--text)}.color-row{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.color-choice{height:31px;border:2px solid transparent;border-radius:50%;cursor:pointer}.color-choice.active{outline:2px solid var(--text);outline-offset:2px}.studio-note{font-size:10px;color:var(--muted);margin:12px 0}.export-btn{width:100%;padding:14px;background:var(--text);color:var(--bg);border:0;font-size:10px;letter-spacing:.15em;text-transform:uppercase}.export-btn:hover{background:var(--accent)}.studio-reset{background:none;border:0;text-decoration:underline;font-size:11px;margin-top:12px;color:var(--muted)}
 @media(max-width:800px){.section{padding:75px 7%}.nav{height:70px}.nav-links{display:none}.menu-toggle{display:block}.hero{min-height:850px;align-items:flex-start;padding-top:155px}.hero-image{inset:0;opacity:.4;background-position:65% center}.hero-content{max-width:100%}.hero h1{font-size:65px}.intro,.philosophy,.booking-wrap{grid-template-columns:1fr}.intro-image{height:420px;order:2}.philosophy-image{height:420px}.service-grid{grid-template-columns:1fr 1fr}.testimonial-grid{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}.booking-form{padding:25px}.footer-main{flex-direction:column}}
 @media(max-width:520px){.service-grid{grid-template-columns:1fr}.service-image{height:290px}.form-grid{grid-template-columns:1fr}.hero h1{font-size:55px}.hero-bottom{font-size:8px}.footer-bottom{gap:15px;flex-direction:column}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
-</style>
-</head>
-<body>
-<div id="intro-screen"><canvas id="introCanvas"></canvas><div class="intro-brand" id="introBrand"><h2>NOVA</h2><div class="intro-line" id="introLine"></div><p>Nails & Beauty</p></div></div>
-<header class="nav"><a class="logo" href="#home">NOVA<small>NAILS & BEAUTY</small></a><nav class="nav-links"><a href="#about">Our Story</a><a href="#services">Treatments</a><a href="#philosophy">Our Philosophy</a><a href="#booking">Book Now</a></nav><a href="#booking" class="btn hidden md:inline-flex">Reserve Your Moment</a><button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button></header>
-<div id="mobile-overlay"><button class="mobile-close" id="mobileClose" aria-label="Close menu">×</button><a href="#about">Our Story</a><a href="#services">Treatments</a><a href="#philosophy">Our Philosophy</a><a href="#booking">Book Now</a></div>
-<section class="hero" id="home"><div class="hero-image"></div><canvas class="hero-canvas" id="heroCanvas"></canvas><div class="hero-content"><span class="eyebrow">A sanctuary for self-care</span><h1>Beauty in<br>every <em>little</em><br>detail.</h1><p>A thoughtful approach to nails and beauty. Step away from the everyday and discover your own moment of calm.</p><a href="#booking" class="btn">Discover Your Moment <span>↗</span></a></div><div class="hero-bottom"><span>01 — A moment for yourself</span><span>Scroll to discover ↓</span></div></section>
-<section class="section" id="about"><div class="intro"><div class="intro-image reveal"><img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=1000&q=85" alt="Elegant natural manicure"><div class="image-caption">THE NOVA EXPERIENCE</div></div><div class="intro-copy reveal"><span class="eyebrow">Welcome to Nova</span><h2 class="section-title">A little space<br>to <em>reconnect.</em></h2><p>We believe beauty is more than the finished result. It's the feeling of slowing down, being looked after and taking a little time just for you.</p><p>At Nova, every treatment is an opportunity to unwind, refresh and leave feeling beautifully yourself.</p><a href="#services" class="btn btn-outline">Explore Treatments ↗</a></div></div></section>
-<section class="section services" id="services"><div class="section-head"><div><span class="eyebrow">Thoughtfully curated</span><h2 class="section-title">The art of <em>self-care.</em></h2></div><p style="max-width:290px;color:var(--muted);font-size:13px">Beautiful treatments, considered details and a little time to yourself.</p></div><div class="service-grid">
-<article class="service-card reveal"><div class="service-image"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=85" alt="Beautiful nail treatment"></div><div class="service-info"><span class="eyebrow">01 / Nails</span><h3>Signature Manicure</h3><p>A beautifully finished manicure with careful shaping, cuticle care and your choice of polish.</p><div class="service-meta"><span>45 minutes</span><span class="price">$55</span></div></div></article>
-<article class="service-card reveal"><div class="service-image"><img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=800&q=85" alt="Elegant gel nails"></div><div class="service-info"><span class="eyebrow">02 / Nails</span><h3>Gel Perfection</h3><p>Long-lasting colour and a glossy finish for beautifully polished nails.</p><div class="service-meta"><span>60 minutes</span><span class="price">$75</span></div></div></article>
-<article class="service-card reveal"><div class="service-image"><img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=800&q=85" alt="Relaxing beauty treatment"></div><div class="service-info"><span class="eyebrow">03 / Beauty</span><h3>Glow Facial</h3><p>A restorative facial designed to refresh, hydrate and leave skin feeling renewed.</p><div class="service-meta"><span>60 minutes</span><span class="price">$95</span></div></div></article>
-<article class="service-card reveal"><div class="service-image"><img src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=800&q=85" alt="Pedicure treatment"></div><div class="service-info"><span class="eyebrow">04 / Nails</span><h3>Essential Pedicure</h3><p>A relaxing treatment with gentle exfoliation, nail care and a polished finish.</p><div class="service-meta"><span>50 minutes</span><span class="price">$65</span></div></div></article>
-<article class="service-card reveal"><div class="service-image"><img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=800&q=85" alt="Beauty and skincare treatment"></div><div class="service-info"><span class="eyebrow">05 / Beauty</span><h3>Skin Ritual</h3><p>A personalised skincare experience with nourishing products and a moment of relaxation.</p><div class="service-meta"><span>45 minutes</span><span class="price">$80</span></div></div></article>
-<article class="service-card reveal"><div class="service-image"><img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=85" alt="Beauty treatment products"></div><div class="service-info"><span class="eyebrow">06 / Beauty</span><h3>The Nova Ritual</h3><p>A little of everything. A curated combination of our favourite beauty treatments.</p><div class="service-meta"><span>90 minutes</span><span class="price">$145</span></div></div></article></div></section>
-<section class="section" id="philosophy"><div class="philosophy"><div class="reveal"><span class="eyebrow">Less rush. More ritual.</span><div class="quote">"True beauty begins with the moments we give ourselves."</div><p style="color:var(--muted);max-width:390px;margin-bottom:30px">We believe in thoughtful treatments, a calm environment and the little details that make an ordinary appointment feel extraordinary.</p><a href="#booking" class="btn btn-outline">Experience Nova ↗</a></div><div class="philosophy-image reveal"><img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=1000&q=85" alt="Minimalist spa interior"></div></div></section>
-<section class="section booking" id="booking"><div class="booking-wrap"><div class="booking-intro reveal"><span class="eyebrow">Your time starts here</span><h2 class="section-title">Make room<br>for <em>you.</em></h2><p>Choose your treatment, select a date and preferred time, and let us take care of the rest.</p><div style="margin-top:45px"><span class="eyebrow">A little reminder</span><p>Beautiful things take time. Your moment of calm is waiting.</p></div></div>
-<form class="booking-form reveal" id="bookingForm"><span class="eyebrow">01 / Your appointment</span><h3 class="serif" style="font-size:29px;margin:8px 0 27px">Reserve your moment.</h3><div class="form-row"><label class="form-label" for="serviceSelect">Choose your treatment</label><select class="field" id="serviceSelect" required><option value="">Select a treatment</option><option value="55">Signature Manicure — $55</option><option value="75">Gel Perfection — $75</option><option value="95">Glow Facial — $95</option><option value="65">Essential Pedicure — $65</option><option value="80">Skin Ritual — $80</option><option value="145">The Nova Ritual — $145</option></select></div><div class="form-grid"><div><label class="form-label" for="bookingDate">Preferred date</label><input class="field" type="date" id="bookingDate" required></div><div><label class="form-label" for="bookingTime">Preferred time</label><select class="field" id="bookingTime" required><option value="">Select time</option><option>9:00 AM</option><option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option><option>1:00 PM</option><option>2:00 PM</option><option>3:00 PM</option><option>4:00 PM</option></select></div></div><div class="form-grid"><div><label class="form-label" for="customerName">Your name</label><input class="field" type="text" id="customerName" placeholder="Full name" required></div><div><label class="form-label" for="customerEmail">Email address</label><input class="field" type="email" id="customerEmail" placeholder="you@example.com" required></div></div><div class="booking-total"><span class="eyebrow">Your treatment total</span><strong id="bookingPrice">$0.00</strong></div><button type="submit" class="btn" style="width:100%">Request Appointment ↗</button><div id="bookingMessage" role="status" aria-live="polite"></div><p style="font-size:10px;color:var(--muted);margin-top:15px">Demo booking system. No real appointment is submitted or reserved.</p></form></div></section>
-<section class="section testimonials"><span class="eyebrow">Kind words</span><h2 class="section-title">The Nova feeling.</h2><div class="testimonial-grid"><div class="review reveal"><div class="stars">★★★★★</div><p>"Such a beautiful experience. I left feeling completely refreshed."</p><small>— Client testimonial placeholder</small></div><div class="review reveal"><div class="stars">★★★★★</div><p>"The attention to detail is wonderful. My new favourite little escape."</p><small>— Client testimonial placeholder</small></div><div class="review reveal"><div class="stars">★★★★★</div><p>"A lovely atmosphere, gorgeous results and such a relaxing experience."</p><small>— Client testimonial placeholder</small></div></div></section>
-<section class="cta"><span class="eyebrow" style="color:var(--accent)">Your moment awaits</span><h2>A little more you.<br>A little less everything else.</h2><p>Take a breath. Take some time. Come find your Nova moment.</p><a href="#booking" class="btn">Book Your Experience ↗</a></section>
-<footer><div class="footer-main"><div><div class="logo">NOVA<small>NAILS & BEAUTY</small></div><p style="color:var(--muted);font-size:12px;margin-top:20px">A moment of calm. A touch of beauty.</p></div><div><span class="eyebrow">Explore</span><div class="footer-links" style="margin-top:17px"><a href="#about">Our Story</a><a href="#services">Treatments</a><a href="#philosophy">Philosophy</a><a href="#booking">Book Now</a></div></div><div><span class="eyebrow">Find us</span><p style="font-size:12px;color:var(--muted)">Your local beauty sanctuary<br>Location details coming soon</p><p style="font-size:12px">hello@novanails.com.au</p></div></div><div class="footer-bottom"><span>© <span id="year"></span> Nova Nails & Beauty. All rights reserved.</span><span>Created with intention. Designed for you.</span></div></footer>
-<div id="studio" aria-label="Website theme customiser"><div class="studio-header"><div><span class="eyebrow">Nova design studio</span><h3>Make it yours.</h3></div><button class="studio-close" id="studioClose" aria-label="Close customiser">×</button></div>
-<div class="control"><div class="control-head"><label>Colour collection</label></div><div class="color-row" id="palette"><button class="color-choice active" title="Zen" data-palette="zen" style="background:#9ba58b"></button><button class="color-choice" title="Rose" data-palette="rose" style="background:#c39c9b"></button><button class="color-choice" title="Sand" data-palette="sand" style="background:#c4aa88"></button><button class="color-choice" title="Midnight" data-palette="midnight" style="background:#626c77"></button><button class="color-choice" title="Minimal" data-palette="minimal" style="background:#777"></button></div></div>
-<div class="control"><label for="customBg">Background colour</label><input type="color" id="customBg" value="#f5f1e9" style="width:100%;height:35px;border:0;background:none"></div><div class="control"><label for="customAccent">Accent colour</label><input type="color" id="customAccent" value="#9ba58b" style="width:100%;height:35px;border:0;background:none"></div><div class="control"><label for="customText">Text colour</label><input type="color" id="customText" value="#292923" style="width:100%;height:35px;border:0;background:none"></div>
-<div class="control"><label for="fontSelect">Typography</label><select id="fontSelect"><option value="'DM Sans',sans-serif">DM Sans — Modern</option><option value="'Inter',sans-serif">Inter — Minimal</option><option value="'Poppins',sans-serif">Poppins — Contemporary</option><option value="Arial,sans-serif">Arial — Classic</option></select></div><div class="control"><label for="headingSelect">Heading style</label><select id="headingSelect"><option value="'Playfair Display',serif">Playfair Display — Editorial</option><option value="'DM Sans',sans-serif">DM Sans — Modern</option><option value="'Poppins',sans-serif">Poppins — Contemporary</option></select></div>
-<div class="control"><div class="control-head"><label for="fontSize">Base font size</label><output id="fontSizeOut">16px</output></div><input type="range" id="fontSize" min="13" max="21" value="16"></div><div class="control"><div class="control-head"><label for="radius">Corner roundness</label><output id="radiusOut">16px</output></div><input type="range" id="radius" min="0" max="35" value="16"></div><div class="control"><div class="control-head"><label for="spacing">Section spacing</label><output id="spacingOut">100%</output></div><input type="range" id="spacing" min="65" max="140" value="100"></div><div class="control"><div class="control-head"><label for="overlayOpacity">Hero image darkness</label><output id="overlayOpacityOut">22%</output></div><input type="range" id="overlayOpacity" min="0" max="65" value="22"></div>
-<div class="control"><label for="animationSelect">Motion style</label><select id="animationSelect"><option value="smooth">Smooth & subtle</option><option value="expressive">Expressive</option><option value="minimal">Minimal movement</option></select></div><div class="control"><label for="imageStyle">Image treatment</label><select id="imageStyle"><option value="none">Natural</option><option value="soft">Soft muted</option><option value="mono">Black & white</option><option value="warm">Warm tones</option></select></div><p class="studio-note">Changes are instant. Export preserves the selected theme and removes this design studio.</p><button class="export-btn" id="exportBtn">↓ Export final website ZIP</button><button class="studio-reset" id="resetBtn">Reset all settings</button><div id="exportStatus" style="font-size:11px;margin-top:12px" role="status"></div></div>
-<button id="studio-toggle" aria-label="Open design studio" title="Customise website">✳</button>
-<script>
+        </style>
+    </head>
+    <body>
+        <div id="intro-screen">
+            <canvas id="introCanvas"></canvas>
+            <div class="intro-brand" id="introBrand">
+                <a href="/" aria-label="Home">
+                    <img src="logo-nobg.png" alt="Nova Nails & Beauty logo">
+                </a>
+            </div>
+        </div>
+        <header class="nav">
+            <a class="nav-logo" href="#home" aria-label="Nova Nails & Beauty home"><img src="logo-nav.png" alt="Nova Nails & Beauty"></a>
+            <nav class="nav-links">
+                <a href="#about">Our Story</a><a href="#services">Treatments</a><a href="#philosophy">Our Philosophy</a><a href="#booking">Book Now</a>
+            </nav>
+            <a href="#booking" class="btn hidden md:inline-flex">Reserve Your Moment</a><button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+        </header>
+        <div id="mobile-overlay">
+            <button class="mobile-close" id="mobileClose" aria-label="Close menu">×</button><a href="#about">Our Story</a><a href="#services">Treatments</a><a href="#philosophy">Our Philosophy</a><a href="#booking">Book Now</a>
+        </div>
+        <section class="hero" id="home">
+            <div class="hero-image"></div>
+            <canvas class="hero-canvas" id="heroCanvas"></canvas>
+            <div class="hero-content">
+                <span class="eyebrow">A sanctuary for self-care</span>
+                <h1>Beauty in<br>every <em>little</em><br>detail.</h1>
+                <p>
+                    A thoughtful approach to nails and beauty. Step away from the everyday and discover your own moment of calm.
+                </p>
+                <a href="#booking" class="btn">Discover Your Moment <span>↗</span></a>
+            </div>
+            <div class="hero-bottom">
+                <span>01 — A moment for yourself</span><span>Scroll to discover ↓</span>
+            </div>
+        </section>
+        <section class="section" id="about">
+            <div class="intro">
+                <div class="intro-image reveal">
+                    <img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=1000&q=85" alt="Elegant natural manicure">
+                    <div class="image-caption">THE NOVA EXPERIENCE</div>
+                </div>
+                <div class="intro-copy reveal">
+                    <span class="eyebrow">Welcome to Nova</span>
+                    <h2 class="section-title">A little space<br>to <em>reconnect.</em></h2>
+                    <p>
+                        We believe beauty is more than the finished result. It's the feeling of slowing down, being looked after and taking a little time just for you.
+                    </p>
+                    <p>
+                        At Nova, every treatment is an opportunity to unwind, refresh and leave feeling beautifully yourself.
+                    </p>
+                    <a href="#services" class="btn btn-outline">Explore Treatments ↗</a>
+                </div>
+            </div>
+        </section>
+        <section class="section services" id="services">
+            <div class="section-head">
+                <div>
+                    <span class="eyebrow">Thoughtfully curated</span>
+                    <h2 class="section-title">The art of <em>self-care.</em></h2>
+                </div>
+                <p style="max-width:290px;color:var(--muted);font-size:13px">
+                    Beautiful treatments, considered details and a little time to yourself.
+                </p>
+            </div>
+            <div class="service-grid">
+                <article class="service-card reveal">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=85" alt="Beautiful nail treatment">
+                    </div>
+                    <div class="service-info">
+                        <span class="eyebrow">01 / Nails</span>
+                        <h3>Signature Manicure</h3>
+                        <p>
+                            A beautifully finished manicure with careful shaping, cuticle care and your choice of polish.
+                        </p>
+                        <div class="service-meta">
+                            <span>45 minutes</span><span class="price">$55</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="service-card reveal">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=800&q=85" alt="Elegant gel nails">
+                    </div>
+                    <div class="service-info">
+                        <span class="eyebrow">02 / Nails</span>
+                        <h3>Gel Perfection</h3>
+                        <p>
+                            Long-lasting colour and a glossy finish for beautifully polished nails.
+                        </p>
+                        <div class="service-meta">
+                            <span>60 minutes</span><span class="price">$75</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="service-card reveal">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=800&q=85" alt="Relaxing beauty treatment">
+                    </div>
+                    <div class="service-info">
+                        <span class="eyebrow">03 / Beauty</span>
+                        <h3>Glow Facial</h3>
+                        <p>
+                            A restorative facial designed to refresh, hydrate and leave skin feeling renewed.
+                        </p>
+                        <div class="service-meta">
+                            <span>60 minutes</span><span class="price">$95</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="service-card reveal">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=800&q=85" alt="Pedicure treatment">
+                    </div>
+                    <div class="service-info">
+                        <span class="eyebrow">04 / Nails</span>
+                        <h3>Essential Pedicure</h3>
+                        <p>
+                            A relaxing treatment with gentle exfoliation, nail care and a polished finish.
+                        </p>
+                        <div class="service-meta">
+                            <span>50 minutes</span><span class="price">$65</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="service-card reveal">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=800&q=85" alt="Beauty and skincare treatment">
+                    </div>
+                    <div class="service-info">
+                        <span class="eyebrow">05 / Beauty</span>
+                        <h3>Skin Ritual</h3>
+                        <p>
+                            A personalised skincare experience with nourishing products and a moment of relaxation.
+                        </p>
+                        <div class="service-meta">
+                            <span>45 minutes</span><span class="price">$80</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="service-card reveal">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=85" alt="Beauty treatment products">
+                    </div>
+                    <div class="service-info">
+                        <span class="eyebrow">06 / Beauty</span>
+                        <h3>The Nova Ritual</h3>
+                        <p>
+                            A little of everything. A curated combination of our favourite beauty treatments.
+                        </p>
+                        <div class="service-meta">
+                            <span>90 minutes</span><span class="price">$145</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="section" id="philosophy">
+            <div class="philosophy">
+                <div class="reveal">
+                    <span class="eyebrow">Less rush. More ritual.</span>
+                    <div class="quote">
+                        "True beauty begins with the moments we give ourselves."
+                    </div>
+                    <p style="color:var(--muted);max-width:390px;margin-bottom:30px">
+                        We believe in thoughtful treatments, a calm environment and the little details that make an ordinary appointment feel extraordinary.
+                    </p>
+                    <a href="#booking" class="btn btn-outline">Experience Nova ↗</a>
+                </div>
+                <div class="philosophy-image reveal">
+                    <img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=1000&q=85" alt="Minimalist spa interior">
+                </div>
+            </div>
+        </section>
+        <section class="section booking" id="booking">
+            <div class="booking-wrap">
+                <div class="booking-intro reveal">
+                    <span class="eyebrow">Your time starts here</span>
+                    <h2 class="section-title">Make room<br>for <em>you.</em></h2>
+                    <p>
+                        Choose your treatment, select a date and preferred time, and let us take care of the rest.
+                    </p>
+                    <div style="margin-top:45px">
+                        <span class="eyebrow">A little reminder</span>
+                        <p>Beautiful things take time. Your moment of calm is waiting.</p>
+                    </div>
+                </div>
+                <form class="booking-form reveal" id="bookingForm">
+                    <span class="eyebrow">01 / Your appointment</span>
+                    <h3 class="serif" style="font-size:29px;margin:8px 0 27px">
+                        Reserve your moment.
+                    </h3>
+                    <div class="form-row">
+                        <label class="form-label" for="serviceSelect">Choose your treatment</label><select class="field" id="serviceSelect" required>
+                        <option value="">Select a treatment</option>
+                        <option value="55">Signature Manicure — $55</option>
+                        <option value="75">Gel Perfection — $75</option>
+                        <option value="95">Glow Facial — $95</option>
+                        <option value="65">Essential Pedicure — $65</option>
+                        <option value="80">Skin Ritual — $80</option>
+                        <option value="145">The Nova Ritual — $145</option>
+                        </select>
+                    </div>
+                    <div class="form-grid">
+                        <div>
+                            <label class="form-label" for="bookingDate">Preferred date</label><input class="field" type="date" id="bookingDate" required>
+                        </div>
+                        <div>
+                            <label class="form-label" for="bookingTime">Preferred time</label><select class="field" id="bookingTime" required>
+                            <option value="">Select time</option>
+                            <option>9:00 AM</option>
+                            <option>10:00 AM</option>
+                            <option>11:00 AM</option>
+                            <option>12:00 PM</option>
+                            <option>1:00 PM</option>
+                            <option>2:00 PM</option>
+                            <option>3:00 PM</option>
+                            <option>4:00 PM</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-grid">
+                        <div>
+                            <label class="form-label" for="customerName">Your name</label><input class="field" type="text" id="customerName" placeholder="Full name" required>
+                        </div>
+                        <div>
+                            <label class="form-label" for="customerEmail">Email address</label><input class="field" type="email" id="customerEmail" placeholder="you@example.com" required>
+                        </div>
+                    </div>
+                    <div class="booking-total">
+                        <span class="eyebrow">Your treatment total</span><strong id="bookingPrice">$0.00</strong>
+                    </div>
+                    <button type="submit" class="btn" style="width:100%">Request Appointment ↗</button>
+                    <div id="bookingMessage" role="status" aria-live="polite"></div>
+                    <p style="font-size:10px;color:var(--muted);margin-top:15px">
+                        Demo booking system. No real appointment is submitted or reserved.
+                    </p>
+                </form>
+            </div>
+        </section>
+        <section class="section testimonials">
+            <span class="eyebrow">Kind words</span>
+            <h2 class="section-title">The Nova feeling.</h2>
+            <div class="testimonial-grid">
+                <div class="review reveal">
+                    <div class="stars">★★★★★</div>
+                    <p>"Such a beautiful experience. I left feeling completely refreshed."</p>
+                    <small>— Client testimonial placeholder</small>
+                </div>
+                <div class="review reveal">
+                    <div class="stars">★★★★★</div>
+                    <p>"The attention to detail is wonderful. My new favourite little escape."</p>
+                    <small>— Client testimonial placeholder</small>
+                </div>
+                <div class="review reveal">
+                    <div class="stars">★★★★★</div>
+                    <p>"A lovely atmosphere, gorgeous results and such a relaxing experience."</p>
+                    <small>— Client testimonial placeholder</small>
+                </div>
+            </div>
+        </section>
+        <section class="cta">
+            <span class="eyebrow" style="color:var(--accent)">Your moment awaits</span>
+            <h2>A little more you.<br>A little less everything else.</h2>
+            <p>Take a breath. Take some time. Come find your Nova moment.</p>
+            <a href="#booking" class="btn">Book Your Experience ↗</a>
+        </section>
+        <footer>
+            <div class="footer-main">
+                <div>
+                    <div class="logo">NOVA<small>NAILS & BEAUTY</small></div>
+                    <p style="color:var(--muted);font-size:12px;margin-top:20px">
+                        A moment of calm. A touch of beauty.
+                    </p>
+                </div>
+                <div>
+                    <span class="eyebrow">Explore</span>
+                    <div class="footer-links" style="margin-top:17px">
+                        <a href="#about">Our Story</a><a href="#services">Treatments</a><a href="#philosophy">Philosophy</a><a href="#booking">Book Now</a>
+                    </div>
+                </div>
+                <div>
+                    <span class="eyebrow">Find us</span>
+                    <p style="font-size:12px;color:var(--muted)">
+                        Your local beauty sanctuary<br>Location details coming soon
+                    </p>
+                    <p style="font-size:12px">hello@novanails.com.au</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© <span id="year"></span> Nova Nails & Beauty. All rights reserved.</span><span>Created with intention. Designed for you.</span>
+            </div>
+        </footer>
+        <div id="studio" aria-label="Website theme customiser">
+            <div class="studio-header">
+                <div>
+                    <span class="eyebrow">Nova design studio</span>
+                    <h3>Make it yours.</h3>
+                </div>
+                <button class="studio-close" id="studioClose" aria-label="Close customiser">×</button>
+            </div>
+            <div class="control">
+                <div class="control-head"><label>Colour collection</label></div>
+                <div class="color-row" id="palette">
+                    <button class="color-choice active" title="Zen" data-palette="zen" style="background:#9ba58b"></button><button class="color-choice" title="Rose" data-palette="rose" style="background:#c39c9b"></button><button class="color-choice" title="Sand" data-palette="sand" style="background:#c4aa88"></button><button class="color-choice" title="Midnight" data-palette="midnight" style="background:#626c77"></button><button class="color-choice" title="Minimal" data-palette="minimal" style="background:#777"></button>
+                </div>
+            </div>
+            <div class="control">
+                <label for="customBg">Background colour</label><input type="color" id="customBg" value="#f5f1e9" style="width:100%;height:35px;border:0;background:none">
+            </div>
+            <div class="control">
+                <label for="customAccent">Accent colour</label><input type="color" id="customAccent" value="#9ba58b" style="width:100%;height:35px;border:0;background:none">
+            </div>
+            <div class="control">
+                <label for="customText">Text colour</label><input type="color" id="customText" value="#292923" style="width:100%;height:35px;border:0;background:none">
+            </div>
+            <div class="control">
+                <label for="fontSelect">Typography</label><select id="fontSelect">
+                <option value="'DM Sans',sans-serif">DM Sans — Modern</option>
+                <option value="'Inter',sans-serif">Inter — Minimal</option>
+                <option value="'Poppins',sans-serif">Poppins — Contemporary</option>
+                <option value="Arial,sans-serif">Arial — Classic</option>
+                </select>
+            </div>
+            <div class="control">
+                <label for="headingSelect">Heading style</label><select id="headingSelect">
+                <option value="'Playfair Display',serif">Playfair Display — Editorial</option>
+                <option value="'DM Sans',sans-serif">DM Sans — Modern</option>
+                <option value="'Poppins',sans-serif">Poppins — Contemporary</option>
+                </select>
+            </div>
+            <div class="control">
+                <div class="control-head">
+                    <label for="fontSize">Base font size</label><output id="fontSizeOut">16px</output>
+                </div>
+                <input type="range" id="fontSize" min="13" max="21" value="16">
+            </div>
+            <div class="control">
+                <div class="control-head">
+                    <label for="radius">Corner roundness</label><output id="radiusOut">16px</output>
+                </div>
+                <input type="range" id="radius" min="0" max="35" value="16">
+            </div>
+            <div class="control">
+                <div class="control-head">
+                    <label for="spacing">Section spacing</label><output id="spacingOut">100%</output>
+                </div>
+                <input type="range" id="spacing" min="65" max="140" value="100">
+            </div>
+            <div class="control">
+                <div class="control-head">
+                    <label for="overlayOpacity">Hero image darkness</label><output id="overlayOpacityOut">22%</output>
+                </div>
+                <input type="range" id="overlayOpacity" min="0" max="65" value="22">
+            </div>
+            <div class="control">
+                <label for="animationSelect">Motion style</label><select id="animationSelect">
+                <option value="smooth">Smooth & subtle</option>
+                <option value="expressive">Expressive</option>
+                <option value="minimal">Minimal movement</option>
+                </select>
+            </div>
+            <div class="control">
+                <label for="imageStyle">Image treatment</label><select id="imageStyle">
+                <option value="none">Natural</option>
+                <option value="soft">Soft muted</option>
+                <option value="mono">Black & white</option>
+                <option value="warm">Warm tones</option>
+                </select>
+            </div>
+            <p class="studio-note">
+                Changes are instant. Export preserves the selected theme and removes this design studio.
+            </p>
+            <button class="export-btn" id="exportBtn">↓ Export final website ZIP</button><button class="studio-reset" id="resetBtn">Reset all settings</button>
+            <div id="exportStatus" style="font-size:11px;margin-top:12px" role="status"></div>
+        </div>
+        <button id="studio-toggle" aria-label="Open design studio" title="Customise website">✳</button>
+        <script>
 (() => {
 'use strict';
 const $=id=>document.getElementById(id);
@@ -132,10 +486,19 @@ $('year').textContent=new Date().getFullYear();
 function startEntrance(){
  if(window.gsap&&!reducedMotion){
   gsap.registerPlugin(ScrollTrigger);
-  gsap.timeline({delay:.2}).to('#introBrand',{opacity:1,duration:1.2,ease:'power2.out'})
+  const intro = $('intro-screen');
+
+  gsap.timeline({delay:.2})
+   .to('#introBrand',{opacity:1,duration:1.2,ease:'power2.out'})
    .to('#introLine',{width:150,duration:.9,ease:'power2.inOut'},'-.5')
-   .to('#intro-screen',{yPercent:-100,duration:1.2,ease:'power4.inOut',delay:.45})
-   .set('#intro-screen',{display:'none'});
+   .to(intro,{
+    y:()=>-(intro.offsetHeight+2),
+    duration:1.4,
+    ease:'power3.inOut',
+    delay:.45
+   })
+   .set(intro,{display:'none'});
+
   gsap.from('.hero-content > *',{y:35,opacity:0,duration:1,stagger:.16,ease:'power3.out',delay:2});
   document.querySelectorAll('.reveal').forEach(el=>gsap.from(el,{y:35,opacity:0,duration:.9,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 87%',once:true}}));
  }else{$('introBrand').style.opacity=1;$('intro-screen').style.display='none'}
@@ -166,6 +529,6 @@ $('exportBtn').addEventListener('click',async()=>{
  finally{btn.disabled=false;btn.textContent='↓ Export final website ZIP'}
 });
 })();
-</script>
-</body>
+        </script>
+    </body>
 </html>
